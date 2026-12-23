@@ -1,129 +1,38 @@
-<div align="center">
+<img src="./assets/header.svg" alt="João Guilherme, sysadmin Windows e segurança defensiva" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,100:FF2E92&height=220&section=header&text=Jo%C3%A3o%20Guilherme&fontSize=42&fontColor=FF2E92&fontAlignY=35&animation=fadeIn&desc=Sysadmin%20%7C%20Cybersecurity%20%7C%20Backend&descAlignY=55&descSize=18&descColor=FFFFFF" width="100%"/>
+Sou sysadmin em São Luís, MA. Cuido de infraestrutura Windows, redes e segurança, e construo as ferramentas que faltam no caminho: auditoria de Active Directory, regras de detecção testadas em CI e APIs em Python.
 
-<a href="https://www.linkedin.com/in/jo%C3%A3o-guilherme-soares-oliveira-ab1619339/">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=FF2E92&background=00000000&center=true&vCenter=true&width=600&lines=Administrador+de+Sistemas;Cybersecurity+%26+Redes;Python+%7C+Java+%7C+C+%2F+C%23;Sempre+quebrando+algo+em+producao+%3A)" alt="Typing SVG" />
-</a>
+> *EN: Windows sysadmin focused on defensive security. I build Active Directory auditing tools, detection-as-code and Python APIs.*
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logoColor=FF2E92)](https://www.linkedin.com/in/jo%C3%A3o-guilherme-soares-oliveira-ab1619339/)
+[![Site](https://img.shields.io/badge/Site-FF2E92?style=for-the-badge)](https://joao-guilherm-dev.github.io)
+[![E-mail](https://img.shields.io/badge/E--mail-0D0D0D?style=for-the-badge)](mailto:jonhsoares2104@gmail.com)
 
-<br>
+## Da brecha ao alerta
 
-## 🖤 Sobre mim
+Três projetos que se completam em torno do mesmo problema: encontrar a falha, detectar o ataque e investigar o que aconteceu.
 
-- 🖥️ Atuo como **sysadmin**, cuidando de infraestrutura, redes e segurança no dia a dia
-- 🔐 Tenho interesse forte em **cibersegurança**, desde hardening até análise de vulnerabilidades
-- 🐍 Uso **Python** e **SQL/PostgreSQL** para automatizar tarefas e lidar com dados
-- ⚙️ Também trabalho com **Java, C e C#** em projetos e estudos
-- 🌐 Gosto de entender como as coisas conversam entre si — **redes** é onde tudo faz sentido pra mim
-- 📡 Estudo e integro **APIs** em soluções de automação e monitoramento
+| Projeto | O que faz |
+|---|---|
+| **Achar**<br>[**ADShield**](https://github.com/joao-guilherm-dev/ADShield) | Audita o Active Directory com 16 verificações, dá nota de 0 a 100 e gera um relatório do que corrigir primeiro. Somente leitura.<br><sub>PowerShell, Pester</sub> |
+| **Detectar**<br>[**wazuh-ad-detections**](https://github.com/joao-guilherm-dev/wazuh-ad-detections) | 9 detecções de ataques a AD, como Kerberoasting e DCSync, em Wazuh e Sigma. Cada regra é testada no CI contra logs de exemplo.<br><sub>Wazuh, Sigma</sub> |
+| **Investigar**<br>[**soc-homelab**](https://github.com/joao-guilherm-dev/soc-homelab) | Um SOC que cabe num PC de 8 GB: ataque com Kali, detecção com Suricata e casos de investigação documentados.<br><sub>Suricata, EveBox, rsyslog</sub> |
 
-<br>
+## Outros projetos
 
-## 🛠️ Tecnologias
+- [**persistence-hunter**](https://github.com/joao-guilherm-dev/persistence-hunter): encontra o que inicia sozinho no Windows e não deveria, com nota de risco e o motivo de cada ponto. Python puro, sem dependências.
+- [**sentinel-ops-toolkit**](https://github.com/joao-guilherm-dev/sentinel-ops-toolkit): cinco ferramentas de operação e segurança para Windows, incluindo detecção de password spray, integridade de arquivos e um painel estilo NOC.
+- [**API_USUARIOS**](https://github.com/joao-guilherm-dev/API_USUARIOS): API em FastAPI com JWT, perfis de acesso, bloqueio de conta e trilha de auditoria.
+- [**gestor-ti-etl**](https://github.com/joao-guilherm-dev/gestor-ti-etl): junta CSV, Excel e SQL de um time de TI num único relatório executivo com KPIs.
 
-<div align="center">
+## Ferramentas
 
-![Python](https://img.shields.io/badge/Python-0D0D0D?style=for-the-badge&logo=python&logoColor=FF2E92)
-![Java](https://img.shields.io/badge/Java-0D0D0D?style=for-the-badge&logo=openjdk&logoColor=FF2E92)
-![C](https://img.shields.io/badge/C-0D0D0D?style=for-the-badge&logo=c&logoColor=FF2E92)
-![C#](https://img.shields.io/badge/C%23-0D0D0D?style=for-the-badge&logo=csharp&logoColor=FF2E92)
-![SQL](https://img.shields.io/badge/SQL-0D0D0D?style=for-the-badge&logo=mysql&logoColor=FF2E92)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=FF2E92)
-![Linux](https://img.shields.io/badge/Linux-0D0D0D?style=for-the-badge&logo=linux&logoColor=FF2E92)
-![API](https://img.shields.io/badge/API-0D0D0D?style=for-the-badge&logo=fastapi&logoColor=FF2E92)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0D0D0D?style=for-the-badge&logo=hackthebox&logoColor=FF2E92)
-![Networking](https://img.shields.io/badge/Redes-0D0D0D?style=for-the-badge&logo=cisco&logoColor=FF2E92)
+| Área | O que uso |
+|---|---|
+| **Infraestrutura** | Windows, Active Directory, Linux, redes |
+| **Segurança** | Wazuh, Sigma, Suricata, MITRE ATT&CK |
+| **Automação** | PowerShell, Python, GitHub Actions |
+| **Backend e dados** | FastAPI, SQL, PostgreSQL, Docker, pandas |
+| **Também estudo** | Java, C, C# |
 
-</div>
-
-<br>
-
-## 📌 Projetos em destaque
-
-<div align="center">
-
-<a href="https://github.com/joao-guilherm-dev/sentinel-ops-toolkit">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=joao-guilherm-dev&repo=sentinel-ops-toolkit&theme=dark&bg_color=0D0D0D&title_color=FF2E92&icon_color=FF2E92&text_color=FFFFFF&border_color=FF2E92" />
-</a>
-<a href="https://github.com/joao-guilherm-dev/API_USUARIOS">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=joao-guilherm-dev&repo=API_USUARIOS&theme=dark&bg_color=0D0D0D&title_color=FF2E92&icon_color=FF2E92&text_color=FFFFFF&border_color=FF2E92" />
-</a>
-<a href="https://github.com/joao-guilherm-dev/gestor-ti-etl">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=joao-guilherm-dev&repo=gestor-ti-etl&theme=dark&bg_color=0D0D0D&title_color=FF2E92&icon_color=FF2E92&text_color=FFFFFF&border_color=FF2E92" />
-</a>
-<a href="https://github.com/joao-guilherm-dev/driftdetector">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=joao-guilherm-dev&repo=driftdetector&theme=dark&bg_color=0D0D0D&title_color=FF2E92&icon_color=FF2E92&text_color=FFFFFF&border_color=FF2E92" />
-</a>
-<a href="https://github.com/joao-guilherm-dev/stock-analyzer-python">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=joao-guilherm-dev&repo=stock-analyzer-python&theme=dark&bg_color=0D0D0D&title_color=FF2E92&icon_color=FF2E92&text_color=FFFFFF&border_color=FF2E92" />
-</a>
-
-</div>
-
-<br>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=joao-guilherm-dev&show_icons=true&theme=dark&bg_color=0D0D0D&title_color=FF2E92&icon_color=FF2E92&text_color=FFFFFF&border_color=FF2E92&hide_border=false" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=joao-guilherm-dev&layout=compact&theme=dark&bg_color=0D0D0D&title_color=FF2E92&text_color=FFFFFF&border_color=FF2E92&hide_border=false" />
-
-<img src="https://streak-stats.demolab.com/?user=joao-guilherm-dev&theme=dark&background=0D0D0D&stroke=FF2E92&ring=FF2E92&fire=FF2E92&currStreakLabel=FF2E92&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888&border=FF2E92" />
-
-</div>
-
-<br>
-
-<br>
-
-## 📈 Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=joao-guilherm-dev&theme=react-dark" width="100%" />
-
-</div>
-
-<br>
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=joao-guilherm-dev" />
-
-</div>
-
-<br>
-
-## 🐍 Contribuições (Snake)
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/joao-guilherm-dev/joao-guilherm-dev/output/github-contribution-grid-snake-dark.svg" alt="snake" />
-
-</div>
-
-<br>
-
-## 🔗 Redes sociais
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/jo%C3%A3o-guilherme-soares-oliveira-ab1619339/">
-  <img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=FF2E92" />
-</a>
-<a href="https://www.instagram.com/jaonzks">
-  <img src="https://img.shields.io/badge/Instagram-0D0D0D?style=for-the-badge&logo=instagram&logoColor=FF2E92" />
-</a>
-
-</div>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,100:FF2E92&height=100&section=footer" width="100%"/>
-
-</div>
+<img src="https://raw.githubusercontent.com/joao-guilherm-dev/joao-guilherm-dev/output/github-contribution-grid-snake-dark.svg" alt="Animação do meu gráfico de contribuições no GitHub" width="100%" />

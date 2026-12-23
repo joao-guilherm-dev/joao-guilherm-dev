@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+<title id="t">João Guilherme, sysadmin Windows e segurança defensiva</title>
+<desc id="d">Terminal com o nome, a função e a frase: acho a brecha, escrevo a detecção, automatizo o resto.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace}
+.p{fill:#FF2E92}.w{fill:#F5F0F3}.g{fill:#A79AA2}
+.l{animation:in .4s ease-out both}
+.b{animation:in .4s ease-out .5s both}.c{animation:in .4s ease-out 1s both}.e{animation:in .4s ease-out 1.5s both}
+.k{animation:bl 1.1s steps(1) 2s infinite}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l,.b,.c,.e,.k{animation:none}}
+</style>
+<rect x="1.5" y="1.5" width="1197" height="427" rx="16" fill="#0D0D0D" stroke="#FF2E92" stroke-opacity=".55" stroke-width="3"/>
+<text class="l" x="56" y="78" font-size="30"><tspan class="p">PS C:\&gt;</tspan><tspan class="w"> whoami</tspan></text>
+<text class="b p" x="52" y="180" font-size="92" font-weight="700">João Guilherme</text>
+<text class="b w" x="56" y="238" font-size="36">Sysadmin Windows + segurança defensiva</text>
+<text class="c" x="56" y="322" font-size="30"><tspan class="p">PS C:\&gt;</tspan><tspan class="w"> Get-Content .\foco.txt</tspan></text>
+<text class="e g" x="56" y="374" font-size="30">Acho a brecha, escrevo a detecção, automatizo o resto.</text>
+<rect class="k" x="1034" y="348" width="16" height="32" fill="#FF2E92"/>
+</svg>
