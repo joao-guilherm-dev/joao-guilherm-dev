@@ -4,19 +4,19 @@ Sou sysadmin em São Luís, MA. Cuido de infraestrutura Windows, redes e seguran
 
 > *EN: Windows sysadmin focused on defensive security. I build Active Directory auditing tools, detection-as-code and Python APIs.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logoColor=FF2E92)](https://www.linkedin.com/in/jo%C3%A3o-guilherme-soares-oliveira-ab1619339/)
-[![Site](https://img.shields.io/badge/Site-FF2E92?style=for-the-badge)](https://joao-guilherm-dev.github.io)
-[![E-mail](https://img.shields.io/badge/E--mail-0D0D0D?style=for-the-badge)](mailto:jonhsoares2104@gmail.com)
+<a href="https://www.linkedin.com/in/jo%C3%A3o-guilherme-soares-oliveira-ab1619339/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="38" /></a>
+<a href="https://joao-guilherm-dev.github.io"><img src="./assets/btn-site.svg" alt="Meu site" height="38" /></a>
+<a href="mailto:jonhsoares2104@gmail.com"><img src="./assets/btn-email.svg" alt="E-mail" height="38" /></a>
 
 ## Da brecha ao alerta
 
 Três projetos que se completam em torno do mesmo problema: encontrar a falha, detectar o ataque e investigar o que aconteceu.
 
-| Projeto | O que faz |
-|---|---|
-| **Achar**<br>[**ADShield**](https://github.com/joao-guilherm-dev/ADShield) | Audita o Active Directory com 16 verificações, dá nota de 0 a 100 e gera um relatório do que corrigir primeiro. Somente leitura.<br><sub>PowerShell, Pester</sub> |
-| **Detectar**<br>[**wazuh-ad-detections**](https://github.com/joao-guilherm-dev/wazuh-ad-detections) | 9 detecções de ataques a AD, como Kerberoasting e DCSync, em Wazuh e Sigma. Cada regra é testada no CI contra logs de exemplo.<br><sub>Wazuh, Sigma</sub> |
-| **Investigar**<br>[**soc-homelab**](https://github.com/joao-guilherm-dev/soc-homelab) | Um SOC que cabe num PC de 8 GB: ataque com Kali, detecção com Suricata e casos de investigação documentados.<br><sub>Suricata, EveBox, rsyslog</sub> |
+<p align="center">
+<a href="https://github.com/joao-guilherm-dev/ADShield"><img src="./assets/card-adshield.svg" alt="Achar: ADShield. Audita o Active Directory com 16 verificações, dá nota de 0 a 100 e diz o que corrigir primeiro. PowerShell · Pester." width="272" /></a>
+<a href="https://github.com/joao-guilherm-dev/wazuh-ad-detections"><img src="./assets/card-wazuh.svg" alt="Detectar: wazuh-ad-detections. 9 detecções de ataques a AD, como Kerberoasting e DCSync, cada uma testada no CI contra logs de exemplo. Wazuh · Sigma." width="272" /></a>
+<a href="https://github.com/joao-guilherm-dev/soc-homelab"><img src="./assets/card-soc.svg" alt="Investigar: soc-homelab. Um SOC que cabe num PC de 8 GB: ataque com Kali, detecção com Suricata e casos de investigação. Suricata · EveBox · rsyslog." width="272" /></a>
+</p>
 
 ## Outros projetos
 
@@ -29,10 +29,10 @@ Três projetos que se completam em torno do mesmo problema: encontrar a falha, d
 
 | Área | O que uso |
 |---|---|
-| **Infraestrutura** | Windows, Active Directory, Linux, redes |
-| **Segurança** | Wazuh, Sigma, Suricata, MITRE ATT&CK |
-| **Automação** | PowerShell, Python, GitHub Actions |
-| **Backend e dados** | FastAPI, SQL, PostgreSQL, Docker, pandas |
-| **Também estudo** | Java, C, C# |
+| **Infraestrutura** | `Windows` `Active Directory` `Linux` `Redes` |
+| **Segurança** | `Wazuh` `Sigma` `Suricata` `MITRE ATT&CK` |
+| **Automação** | `PowerShell` `Python` `GitHub Actions` |
+| **Backend e dados** | `FastAPI` `SQL` `PostgreSQL` `Docker` `pandas` |
+| **Também estudo** | `Java` `C` `C#` |
 
 <img src="https://raw.githubusercontent.com/joao-guilherm-dev/joao-guilherm-dev/output/github-contribution-grid-snake-dark.svg" alt="Animação do meu gráfico de contribuições no GitHub" width="100%" />
